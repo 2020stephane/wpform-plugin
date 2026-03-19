@@ -1,0 +1,1 @@
+console.log('WPForm Plugin chargé');
